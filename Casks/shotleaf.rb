@@ -1,6 +1,6 @@
 cask "shotleaf" do
-  version "0.5.0"
-  sha256 "e2b05b0f46e69861359bf8988a8ba9ce92e1c6690d142d793c9ecb2e94803e7d"
+  version "0.5.1"
+  sha256 "c2bac1712e12c3ea2471bf5a239d48ae10f9518df519e0e922ef14e59ecccc2e"
 
   url "https://github.com/Syvyj/shotleaf/releases/download/v#{version}/Shotleaf.dmg"
   name "Shotleaf"
